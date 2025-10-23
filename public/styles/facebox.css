@@ -1,0 +1,135 @@
+#facebox .b {
+  background:url(../images/b.png);
+}
+
+#facebox .popup .tl {
+  background:url(../images/pink_tl.png) no-repeat;
+  height: 6px;
+  width: 6px;
+}
+
+#facebox .popup .tm {
+  border-top: 1px solid #A4183C;
+  background-color: #fff;
+}
+
+#facebox .popup .tr {
+  background:url(../images/pink_tr.png) no-repeat;
+}
+
+#facebox .popup .ml {
+  border-left: 1px solid #A4183C;
+  background-color: #fff;
+}
+
+#facebox .popup .mr {
+  border-right: 1px solid #A4183C;
+  background-color: #fff;
+}
+
+#facebox .popup .bl {
+  background:url(../images/pink_bl.png) no-repeat;
+}
+
+#facebox .popup .bm {
+  border-bottom: 1px solid #A4183C;
+  background-color: #fff;
+}
+
+#facebox .popup .br {
+  background:url(../images/pink_br.png) no-repeat;
+  height: 6px;
+  width: 6px;
+}
+
+#facebox {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  text-align: left;
+}
+
+#facebox .popup {
+  position: relative;
+  padding-bottom: 50px;
+}
+
+#facebox table {
+  border-collapse: separate;
+  *border-collapse:collapse;
+}
+
+#facebox td {
+  border-bottom: 0;
+  padding: 0;
+}
+
+#facebox .body {
+  padding: 10px;
+  background: #fff;
+  width: 300px;
+}
+
+#facebox .loading {
+  text-align: center;
+}
+
+#facebox .image {
+  text-align: center;
+}
+
+#facebox img {
+  border: 0;
+  margin: 0;
+}
+
+#facebox .footer {
+  text-align: right;
+}
+
+#facebox .tl, #facebox .tr, #facebox .bl, #facebox .br {
+  overflow: hidden;
+  padding: 0;
+}
+
+#facebox_overlay {
+  position: fixed;
+  top: 0px;
+  left: 0px;
+  height:100%;
+  width:100%;
+}
+
+.facebox_hide {
+  z-index:-100;
+}
+
+.facebox_overlayBG {
+  background-color: #000;
+  z-index: 99;
+}
+
+* html #facebox_overlay { /* ie6 hack */
+  position: absolute;
+  height: expression(document.body.scrollHeight > document.body.offsetHeight ? document.body.scrollHeight : document.body.offsetHeight + 'px');
+}
+#facebox .close {
+	position: absolute;
+	right: 5px;
+	top: 5px;
+}
+#facebox .promo .body {
+	padding: 0;
+	background-color: transparent;
+}
+#facebox .promo .tl, #facebox .promo .br {
+	width: 0;
+	height: 0;
+}
+#facebox .promo .tm, #facebox .promo .bm, #facebox .promo .ml, #facebox .promo .mr {
+	border: 0px;
+} 
+#facebox .promo td {
+	border: 0px;
+}

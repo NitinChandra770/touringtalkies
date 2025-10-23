@@ -1,25 +1,45 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { Component } from "react";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import FleetOperators from "./components/FleetOperators";
+import ScrollToTop from "./components/ScrollToTop";
+import Moviemakers from "./components/Moviemakers";
+import Travellers from "./components/Travellers";
+import Productlines from "./components/Productlines";
+import Privacy from "./components/Privacy";
+import Navbar from "./components/Navbar";
+import Terms from "./components/Terms";
+import "./App.css";
+import Body from "./components/Body";
+import Footer from "./components/Footer";
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+export default class App extends Component {
+  render() {
+    return (
+      <Router>
+         <ScrollToTop />
+        <div className="app-container d-flex flex-column min-vh-100">
+          <Navbar />
+          <Routes>
+            <Route
+              path="/"
+              element={
+                <>
+                <div className="flex-fill">
+                  <Body />
+                  </div>
+                </>
+              }
+            />
+            <Route path="/fleetoperators" element={<FleetOperators />} />
+             <Route path="/moviemakers" element={<Moviemakers />} />
+            <Route path="/travellers" element={<Travellers />} /> 
+            <Route path="/productlines" element={<Productlines />} /> 
+            <Route path="/privacy" element={<Privacy />} />
+            <Route path="/terms" element={<Terms />} /> 
+          </Routes>
+           <Footer />
+        </div>
+      </Router>
+    );
+  }
 }
-
-export default App;
